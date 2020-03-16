@@ -13,7 +13,7 @@ GP has many primitives included in the binary itself, 237 to be exact. This page
 |animate | Repeat proceeding statements indefinitely, slower than while
 |v | Defines a variable by the string passed
 |= | Sets the value of a variable
-|https://github.com/0gp/GP-CommunityEdition/wiki/Various-Math-Symbols[Various Math Symbols] | Various math symbol primitives
+|https://github.com/0gp/GP-CommunityEdition/wiki/Various-Math-Symbols[Math Symbols] | Various math symbol primitives
 |Type Conversions | Various type conversion primitives
 |rand | Returns a random float, can optionally take two arguments to specify a range of numbers
 |=======================
