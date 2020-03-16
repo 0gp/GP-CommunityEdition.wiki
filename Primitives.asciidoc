@@ -12,6 +12,7 @@ GP has many primitives included in the binary itself, 237 to be exact. This page
 |for | Repeat the proceeding statements for a given range of values passed
 |animate | Repeat proceeding statements indefinitely, slower than while
 |v | Defines a variable by the string passed
+|= | Sets the value of a variable
 |Math Symbols | Various math symbol primitives
 |Type Conversions | Various type conversion primitives
 | ... | ...
