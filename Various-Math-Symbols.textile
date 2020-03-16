@@ -1,0 +1,16 @@
+<pre><code>
++= - Changes the value of a variable to one plus itself
++ - Adds two numbers together, cannot be used to concatenate strings
+- - Subtracts two numbers
+* - Multiplies two numbers
+/ - Divides two numbers
+% - Find the modulus (divided remainder) of two numbers
+abs - Returns the absolute value of a number
+sqrt - Returns the square root of a number
+sin - Returns the sine of a number
+cos - Returns the cosine of a number
+tan - Returns the tangent of a number
+atan - Returns the angle made by a right triangle given two numbers as input
+exp - Returns e raised to the power passed (exp 1)
+ln - Return the natural logarithm/base e of a number
+</code></pre>
