@@ -10,7 +10,7 @@ GP has many primitives included in the binary itself, 237 to be exact. This page
 |repeat | Repeat proceeding statements the amount of times specified by integer passed
 |while | Repeat proceeding statements as long as the condition passed is true
 |for | Repeat the proceeding statements for a given range of values passed
-|animate | Repeat proceeding statements indefinitely, slower than while
+|animate | Repeat proceeding statements indefinitely, slower than while because it wait for screen refresh every loop
 |v | Defines a variable by the string passed
 |= | Sets the value of a variable
 |https://github.com/0gp/GP-CommunityEdition/wiki/Various-Math-Symbols[Math Symbols] | Various math symbol primitives
