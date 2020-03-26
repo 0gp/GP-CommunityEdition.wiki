@@ -1,6 +1,6 @@
 GP has many primitives included in the binary itself, 240 to be exact. This page is just a small directory for all of them. 
 The primitives are listed here the same way they are when using the `(help)` command.
-
+Some, or most , of the functions listed here might never be seen by you. But it is important to now that they exist because all of GP is based on those.
 
 
 \
