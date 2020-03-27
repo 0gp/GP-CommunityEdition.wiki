@@ -35,3 +35,10 @@ This subFolder is the only one where you can put libraries that need to be loade
 ### `runtime/startup.gp`
 
 This file does have an high importance because it contains the `startup` function that launches the application
+
+### `cloudServer/gp/`
+
+Adding this folder structure allows for your GP instance to host a cloud data server with the user 'gp'
+You can start a local GP cloud server by making a new instance of CloudDataServer
+
+`start (new 'CloudDataServer')`
