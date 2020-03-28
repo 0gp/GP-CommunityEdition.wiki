@@ -258,8 +258,8 @@ Some, or most , of the functions listed here might never be seen by you. But it 
 | sleep | Sleep (i.e. pause) for the given number of milliseconds. Ex. sleep 1000 |
 | commandLine | Return an array containing the command and arguments used to launch GP. |
 | platform | Return a string describing the platform (e.g. 'iOS'). |
-| exec | Ask the OS to execute a command (a string) with zero or more argument strings. Return the pid of the exec-ed process |
-| execStatus | Return the status of an exec-ed process. Return nil if the project is still running. Argument: the process ID returned by exec. |
+| [exec](https://github.com/0gp/GP-CommunityEdition/wiki/Exec)| Ask the OS to execute a command (a string) with zero or more argument strings. Return the pid of the exec-ed process |
+| [execStatus](https://github.com/0gp/GP-CommunityEdition/wiki/execStatus)| Return the status of an exec-ed process. Return nil if the project is still running. Argument: the process ID returned by exec. |
 
 \
 \
