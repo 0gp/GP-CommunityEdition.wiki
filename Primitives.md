@@ -1,6 +1,6 @@
-GP has many primitives included in the binary itself, 240 to be exact. This page is just a small directory for all of them. 
+GP has many primitives included in the binary itself, 245 to be exact. This page is just a small directory for all of them. 
 The primitives are listed here the same way they are when using the `(help)` command.
-Some, or most , of the functions listed here might never be seen by you. But it is important to now that they exist because all of GP is based on those.
+Some, or most , of the functions listed here might never be seen by you. But it is important to now that they exist because all of GP is based on the use of primitives.
 
 
 \
@@ -453,3 +453,7 @@ Some, or most , of the functions listed here might never be seen by you. But it 
 | Primitive name | Quick reference  |
 | --- | ---  |
 | v | Return the value of the given variable. Arguments: variableName . Ex. (var 'varName') |
+| noopPrim | Variant of noop.  |
+| memDumpWords | Print low level memory related stuffs  |
+| memDumpObjects | Print low level memory related stuffs  |
+| objData | Return a binary representation of the object. Arguments: object |
