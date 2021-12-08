@@ -446,3 +446,10 @@ Some, or most , of the functions listed here might never be seen by you. But it 
 | writeSerialPort | Write data to a serial port. Arguments: portID stringOrBinaryData |
 | setSerialPortDTR | Set the DTR line of a serial port. Arguments: portID dtrFlag |
 | setSerialPortRTS | Set the RTS line of a serial port. Arguments: portID rtsFlag |
+
+\
+\
+**-- Other --**
+| Primitive name | Quick reference  |
+| --- | ---  |
+| v | Return the value of the given variable. Arguments: variableName . Ex. (var 'varName') |
