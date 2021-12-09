@@ -452,7 +452,7 @@ Some, or most , of the functions listed here might never be seen by you. But it 
 **-- Other --**
 | Primitive name | Quick reference  |
 | --- | ---  |
-| v | Return the value of the given variable. Arguments: variableName . Ex. (var 'varName') |
+| v | Return the value of the given variable. Arguments: variableName . Ex. (v 'varName') |
 | noopPrim | Variant of noop.  |
 | memDumpWords | Print low level memory related stuffs  |
 | memDumpObjects | Print low level memory related stuffs  |
